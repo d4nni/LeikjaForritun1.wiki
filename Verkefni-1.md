@@ -26,6 +26,8 @@
 ### 6. Útskýringar á hugtökum
     i. Scene View - Svæði þar sem hægt er að skoða allt sem viðkemur senu, hlutir og fleira
     ii. Game View - Svæði þar sem hægt er að skoða hvernig leik sjónarhorn lítur út
-    iii. 
+    iii. Project - Gluggi þar sem hægt er að skoða öll assets og annað sem er inn í leiknum
+    iv. Hierarchy - Gluggi þar sem hægt er að sjá alla objects inn í leiknum og í hvernig röð þeir eru settir
+    v. Inspector - Gluggi sem sýnir allt sem tengist Game Object 
 
 ## [Leikur í spilun](https://www.youtube.com/watch?v=ICDlptFG7FY)
