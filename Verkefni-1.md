@@ -18,4 +18,14 @@
     Game Object er hlutur sem er nokkurs konar merkimiði fyrir allskonar dót í leiknum. Þeir tengja saman components í inspectornum og hlutina í leiknum
     og gera þá þannig componenta, hvort sem það eru skriftur eða annað, virka í leiknum.
 
+### 5. Hvað er líkt og ólíkt með Game Object og Prefab?
+    Það sem er líkt með þessu tvennu er að báðir hlutir eru Game objects. Nema hvað að prefab er game object sem er endurnýtanlegur þannig að ef gerðar 
+    eru breytingar á upprunalega hlutnum, breytast allir sem koma á eftir. Þetta einfaldar það að þurfa að búa til, t.d. margar hindranir og þurfa svo að
+    litlu smáatriði. Í staðinn fyrir að þurfa manually breyta öllum, er bara einum breytt og hinir fylgja.
+
+### 6. Útskýringar á hugtökum
+    i. Scene View - Svæði þar sem hægt er að skoða allt sem viðkemur senu, hlutir og fleira
+    ii. Game View - Svæði þar sem hægt er að skoða hvernig leik sjónarhorn lítur út
+    iii. 
+
 ## [Leikur í spilun](https://www.youtube.com/watch?v=ICDlptFG7FY)
