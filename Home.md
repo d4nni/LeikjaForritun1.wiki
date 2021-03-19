@@ -1,1 +1,1 @@
-Welcome to the LeikjaForritun1 wiki!
+Leikjaforritun 1 Forsíða
