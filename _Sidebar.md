@@ -1,1 +1,1 @@
-* ### [Verkefni 1]()
+* ### [Verkefni 1](https://github.com/d4nni/LeikjaForritun1/wiki/Verkefni-1)
