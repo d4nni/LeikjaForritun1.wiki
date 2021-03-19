@@ -11,6 +11,11 @@
     rammar á sekúndu eru í boði og hvað leikmaður færist hratt áfram o.s.frv. Í raun er lykkjan mikilvægasti parturinn í leiknum.
 
 ### 3. Hvað er asset?
-    Asset eða eign, er fyrirbæri sem hægt er að búa til í Unity.
+    Asset eða eign, er fyrirbæri sem hægt er að búa til í Unity og nota í leikjum. Dæmi um assets eru byggingar, hindranir, skriftur og margt fleira. Má
+    segja að ef þú býrð það til eða tekur annarstaðar frá og notar í leiknum, kallast það asset.
+
+### 4. Hvað er Game Object og hvernig tengist það components í inspector?
+    Game Object er hlutur sem er nokkurs konar merkimiði fyrir allskonar dót í leiknum. Þeir tengja saman components í inspectornum og hlutina í leiknum
+    og gera þá þannig componenta, hvort sem það eru skriftur eða annað, virka í leiknum.
 
 ## [Leikur í spilun](https://www.youtube.com/watch?v=ICDlptFG7FY)
