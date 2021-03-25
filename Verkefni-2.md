@@ -1,1 +1,1 @@
-[WebGL leikur](https://d4nni.github.io/LeikjaForritun1/.)
+[WebGL Build](https://d4nni.github.io/LeikjaForritun1/.)
