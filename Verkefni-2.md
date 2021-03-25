@@ -1,2 +1,2 @@
-[PC Build](https://github.com/d4nni/LeikjaForritun1/tree/main/pcBuild)
-[WebGL Build](https://d4nni.github.io/LeikjaForritun1/.)
+* [PC Build](https://github.com/d4nni/LeikjaForritun1/tree/main/pcBuild)
+* [WebGL Build](https://d4nni.github.io/LeikjaForritun1/.)
