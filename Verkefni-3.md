@@ -5,6 +5,6 @@ Leikmaður þarf að hafa varann á, því ef hann fellur ofan í vatn eða sjó
 borgað sig að leita vel að þeim fyrir hámarks stigafjölda. Leikurinn er svo sigraður þegar leikmaður kemst ofan í eldfjallið á leiðarenda
 
 * ### [Leikur í spilun]()
-* ### [Release]()
+* ### [Release](https://github.com/d4nni/LeikjaForritun1/releases/tag/v1)
 * ### [Kóðar]()
 * ### [Asset mappa]()
