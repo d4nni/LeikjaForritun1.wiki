@@ -7,4 +7,4 @@ borgað sig að leita vel að þeim fyrir hámarks stigafjölda. Leikurinn er sv
 * ### [Leikur í spilun]()
 * ### [Release](https://github.com/d4nni/LeikjaForritun1/releases/tag/v1)
 * ### [Kóðar](https://github.com/d4nni/LeikjaForritun1/tree/main/Kodar/verkefni%203)
-* ### [Asset mappa]()
+* ### [Assets mappa](https://github.com/d4nni/LeikjaForritun1/tree/main/Heimur1/Assets)
