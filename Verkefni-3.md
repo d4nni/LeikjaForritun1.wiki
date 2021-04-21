@@ -8,3 +8,4 @@ borgað sig að leita vel að þeim fyrir hámarks stigafjölda. Leikurinn er sv
 * ### [Release](https://github.com/d4nni/LeikjaForritun1/releases/tag/v1)
 * ### [Kóðar](https://github.com/d4nni/LeikjaForritun1/tree/main/Kodar/verkefni%203)
 * ### [Assets mappa](https://github.com/d4nni/LeikjaForritun1/tree/main/Heimur1/Assets)
+* ### [WebGL build]()
