@@ -4,7 +4,7 @@ Leikmaður þarf að hafa varann á, því ef hann fellur ofan í vatn eða sjó
 Óvinir eru einnig varasamir, því ef rekist er of oft á þá, deyr leikmaður líka. Peningar eru staðsettir út um allt, og getur það
 borgað sig að leita vel að þeim fyrir hámarks stigafjölda. Leikurinn er svo sigraður þegar leikmaður kemst ofan í eldfjallið á leiðarenda
 
-* ### [Leikur í spilun]()
+* ### [Leikur í spilun](https://www.youtube.com/watch?v=pML1Ly6UnOw&t=11s)
 * ### [Release](https://github.com/d4nni/LeikjaForritun1/releases/tag/v1)
 * ### [Kóðar](https://github.com/d4nni/LeikjaForritun1/tree/main/Kodar/verkefni%203)
 * ### [Assets mappa](https://github.com/d4nni/LeikjaForritun1/tree/main/Heimur1/Assets)
