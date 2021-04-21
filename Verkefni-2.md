@@ -1,5 +1,5 @@
 * [Leikur í spilun](https://www.youtube.com/watch?v=sPFv9l5zSBU)
 * [Möppukerfi og kóðar - myndband](https://www.youtube.com/watch?v=LbIus7E7UQA)
-* [Kóðar](https://github.com/d4nni/LeikjaForritun1/tree/main/Kodar)
+* [Kóðar](https://github.com/d4nni/LeikjaForritun1/tree/main/Kodar/verkefni%202)
 * [PC Build](https://github.com/d4nni/LeikjaForritun1/tree/main/pcBuild)
 * [WebGL Build](https://d4nni.github.io/LeikjaForritun1/.)
