@@ -7,3 +7,5 @@
 ## [Myndband af spilun leiks](https://www.youtube.com/watch?v=gt3yudWVsdU)
 
 ## [WebGL Build]()
+
+## [Skriftur](https://github.com/d4nni/LeikjaForritun1/tree/main/Kodar/verkefni%204)
