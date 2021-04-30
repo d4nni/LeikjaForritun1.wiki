@@ -3,3 +3,5 @@
 
 # _Viðbætur_
 Í miðjum tutorial lenti ég í því að það vantaði feature í unity versionið mitt sem var notað í tutorialinum, og þurfti því að ná í fullgerða projectið og nota það. En í staðinn fyrir að gera það, þá tók ég virkni úr því project og gerði mína eigin senu með sömu virkni. Svo bætti ég einnig við Upphafs og lokasenu, þar sem hægt er að ýta á takka til þess að halda áfram inn í leikinn, eða spila aftur.
+
+[Myndband af spilun leiks](https://www.youtube.com/watch?v=gt3yudWVsdU)
