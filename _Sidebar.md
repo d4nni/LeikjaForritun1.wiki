@@ -2,3 +2,4 @@
 * ### [Verkefni 2](https://github.com/d4nni/LeikjaForritun1/wiki/Verkefni-2)
 * ### [Verkefni 3](https://github.com/d4nni/LeikjaForritun1/wiki/Verkefni-3)
 * ### [Verkefni 4](https://github.com/d4nni/LeikjaForritun1/wiki/Verkefni-4)
+* ### [Verkefni 5](https://github.com/d4nni/LeikjaForritun1/wiki/Verkefni-5)
