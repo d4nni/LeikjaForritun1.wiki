@@ -1,1 +1,2 @@
-vek
+[Myndband]()
+[Kóðar]()
